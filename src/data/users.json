@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main St, New York, NY 10001",
+    "phoneNumber": "+1-555-123-4567"
+  },
+  {
+    "id": "2",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "address": "456 Oak Ave, Los Angeles, CA 90210",
+    "phoneNumber": "+1-555-987-6543"
+  },
+  {
+    "id": "3",
+    "name": "Mike Johnson",
+    "email": "mike.johnson@example.com",
+    "address": "789 Pine Rd, Chicago, IL 60601"
+  },
+  {
+    "id": "4",
+    "name": "Sarah Wilson",
+    "email": "sarah.wilson@example.com",
+    "phoneNumber": "+1-555-555-5555"
+  },
+  {
+    "id": "5",
+    "name": "kakha",
+    "email": "kakha@gmail.com",
+    "address": "tsereteli",
+    "phoneNumber": "598829392"
+  },
+  {
+    "id": "6",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main Street, Anytown, USA",
+    "phoneNumber": "+1-555-123-4567"
+  },
+  {
+    "id": "7",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "address": "456 Oak Avenue, Springfield, CA",
+    "phoneNumber": "+1-555-987-6543"
+  },
+  {
+    "id": "8",
+    "name": "Mike Johnson",
+    "email": "mike.johnson@example.com",
+    "address": "789 Pine Street, Denver, CO",
+    "phoneNumber": "+1-555-456-7890"
+  }
+]
